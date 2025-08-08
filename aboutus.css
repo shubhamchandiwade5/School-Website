@@ -1,0 +1,399 @@
+/* ========================================================= */
+/* ABOUT US PAGE (Responsive Styles) */
+/* ========================================================= */
+.about-us-page {
+    min-height: 100vh;
+    width: 100%;
+    background: url('image/cloud-bg.webp') no-repeat center center;
+    background-size: cover;
+    text-align: center;
+    padding: 160px 20px 80px; /* Increased padding-top from 120px to 160px */
+}
+
+.about-us-page .welcome-title {
+    font-size: 2.5rem;
+    color: #e63946;
+    margin-bottom: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.mv-card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.mv-card {
+    display: flex;
+    align-items: center;
+    background-color: #457b9d;
+    color: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 100%;
+    gap: 20px;
+}
+
+.mv-card .mv-icon {
+    width: 180px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.mv-card .mv-icon img {
+    width: 100%;
+    height: auto;
+}
+
+.mv-content {
+    text-align: left;
+}
+
+.mv-card h3 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.mv-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.mv-card.vision-card {
+    flex-direction: row-reverse;
+}
+
+/* ========================================================= */
+/* WHY CHOOSE US SECTION */
+/* ========================================================= */
+.why-choose-us {
+    background-color: #f1faee;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.why-choose-us-header {
+    background-color: #e63946;
+    color: white;
+    padding: 15px 50px;
+    border-radius: 50px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+.why-choose-us-header h2 {
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+.why-choose-us-image {
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    margin-bottom: 40px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.reasons-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.reason-card {
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    flex: 1;
+    max-width: 350px;
+    min-width: 250px;
+    min-height: 250px;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+}
+
+.reason-card:hover {
+    transform: translateY(-10px);
+}
+
+.reason-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.reason-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.card-blue { background-color: #457b9d; }
+.card-red { background-color: #e63946; }
+.card-green { background-color: #52a654; }
+
+/* ========================================================= */
+/* ABOUT OUR FOUNDER SECTION */
+/* ========================================================= */
+.founder-section {
+    background-color: #fff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.founder-content-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.founder-image-container {
+    flex-shrink: 0;
+    width: 350px;
+    height: auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.founder-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.founder-text-container {
+    flex: 1;
+    text-align: left;
+    max-width: 600px;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    color: #457b9d;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.founder-text-container p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* ========================================================= */
+/* FAQ SECTION */
+/* ========================================================= */
+.faq-section {
+    background: url('image/question-bg.webp') no-repeat center center;
+    background-size: cover;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.faq-header-container h2 {
+    background-color: #52a654;
+    color: white;
+    padding: 15px 50px;
+    border-radius: 50px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+.faq-container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.faq-item {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.faq-item:hover {
+    transform: scale(1.02);
+}
+
+.faq-question {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    cursor: pointer;
+    position: relative;
+    padding-right: 30px;
+}
+
+.faq-question::after {
+    content: '+';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    color: #52a654;
+    transition: transform 0.3s ease;
+}
+
+.faq-item:hover .faq-question::after {
+    content: '-';
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    padding-left: 10px;
+    padding-right: 10px;
+    transition: max-height 0.3s ease;
+}
+
+.faq-item:hover .faq-answer {
+    max-height: 200px;
+    padding-top: 15px;
+    padding-bottom: 5px;
+}
+
+.faq-answer p {
+    font-size: 1rem;
+    color: #555;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* ========================================================= */
+/* Responsive styles */
+/* ========================================================= */
+@media (max-width: 992px) {
+    .about-us-page {
+        padding-top: 130px; /* Adjusted for tablets */
+    }
+    .about-us-page .welcome-title {
+        font-size: 2rem;
+    }
+    
+    /* NEW: Stacks the mission and vision icons above the text on mobile */
+    .mv-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mv-content {
+        text-align: center;
+    }
+
+    .mv-card.vision-card {
+        flex-direction: column;
+    }
+
+    .mv-card .mv-icon {
+        margin: 0 0 20px 0;
+        width: 150px;
+    }
+
+    .mv-card h3 {
+        font-size: 1.8rem;
+    }
+
+    .mv-card p {
+        font-size: 0.95rem;
+    }
+
+    .why-choose-us-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .reasons-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .reason-card {
+        width: 100%;
+        max-width: 500px;
+    }
+    
+    .founder-content-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .founder-image-container {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .founder-text-container {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-us-page {
+        padding-top: 110px; /* Adjusted for mobile */
+    }
+
+    .about-us-page .welcome-title {
+        font-size: 1.8rem;
+    }
+
+    .mv-card {
+        padding: 20px;
+    }
+
+    .mv-card .mv-icon {
+        width: 120px;
+    }
+
+    .mv-card h3 {
+        font-size: 1.5rem;
+    }
+
+    .mv-card p {
+        font-size: 0.9rem;
+    }
+
+    .why-choose-us-header h2 {
+        font-size: 1.5rem;
+    }
+    
+    .reason-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+}

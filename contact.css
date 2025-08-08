@@ -1,0 +1,449 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fff;
+    overflow-x: hidden;
+}
+
+.contact-page-content {
+    padding-top: 120px;
+    min-height: calc(100vh - 200px);
+    background-color: #f8fcfd;
+}
+
+.top-tabs {
+    background: none;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.top-tabs span {
+    padding: 12px 25px;
+    margin: 0 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    background-color: #28a745;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+}
+
+#contact-tab {
+    background-color: #28a745;
+}
+
+#admission-tab {
+    background-color: #007bff;
+}
+
+#daycare-tab {
+    background-color: #dc3545;
+}
+
+.top-tabs .active {
+    box-shadow: 0 0 0 3px #fff;
+    transform: translateY(-3px);
+}
+
+.form-location-section {
+    position: relative;
+    padding: 30px 10px;
+    background-image: url('image/contact.webp');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    transition: background-color 0.5s ease;
+}
+
+.star.center-star {
+    width: 60px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.form-container {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.form-section {
+    display: none;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.form-section.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea,
+select {
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    resize: vertical;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 1.1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-weight: 600;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.location {
+    position: relative;
+    text-align: center;
+    /* Adjusted padding-bottom to reduce space for kids, or remove if kids overlap footer */
+    padding-bottom: 100px; /* Reduced from 180px, adjust further if needed */
+    margin-top: 40px;
+}
+
+.location h3 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+#map {
+    width: 80%;
+    max-width: 600px;
+    height: 300px;
+    margin: auto;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 5px solid white;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.kid {
+    position: absolute;
+    bottom: 0;
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+}
+
+.kid-left {
+    left: 0;
+}
+
+.kid-right {
+    right: 0;
+}
+
+/* Button colors (used by JS) */
+#contact-form button {
+    background-color: #3cb043;
+}
+#admission-form button {
+    background-color: #007bff;
+}
+#daycare-form button {
+    background-color: #dc3545;
+}
+
+/* ========================================================= */
+/* FOOTER STYLES */
+/* ========================================================= */
+.footer {
+    background: url('images/yellow_background.png') no-repeat center center/cover;
+    position: relative;
+    padding: 45px 32px 29px;
+    color: #000;
+    overflow: hidden;
+    margin-top: 0; /* Removed the margin-top here */
+}
+
+.footer-heading {
+    color: #000;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-align: left;
+    max-width: 900px;
+    margin-inline: auto;
+    padding: 0 1rem;
+}
+
+.footer-content {
+    background-color: #fff;
+    border-radius: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    max-width: 900px;
+    margin: auto;
+    z-index: 2;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+}
+
+.contact-info,
+.hours-links {
+    flex: 1 1 300px;
+    padding: 1rem;
+}
+
+.contact-info h2,
+.operating-hours h3,
+.quick-links h3 {
+    margin-bottom: 1rem;
+    color: #000;
+}
+
+.operating-hours,
+.quick-links {
+    margin-bottom: 1.5rem;
+}
+
+.quick-links nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    width: 210px;
+}
+
+.quick-links a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.quick-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-decor {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.kids-rainbow {
+    position: absolute;
+    right: 0;
+    bottom: -25px;
+    max-width: 500px;
+    width: 100%;
+    z-index: 1;
+}
+
+.cloud {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    z-index: 2;
+}
+
+.cloud1 {
+    bottom: 111px;
+    left: -2.5%;
+}
+
+.cloud2 {
+    bottom: 295px;
+    left: 35%;
+    top: -1%;
+}
+
+.cloud3 {
+    bottom: 295px;
+    left: 60%;
+    top: -1%;
+}
+
+/* ========================================================= */
+/* Responsive styles for Contact Page */
+/* ========================================================= */
+@media (max-width: 1024px) {
+    .kid {
+        width: 227px;
+        height: 327px;
+    }
+    .cloud {
+        display: none;
+    }
+    .footer-content {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-page-content {
+        padding-top: 100px;
+    }
+    .kid {
+        width: 227px;
+        height: 327px;
+    }
+    .footer-heading {
+        margin-bottom: 12px;
+        margin-top: 87px;
+    }
+    .cloud {
+        display: none;
+    }
+    .top-tabs span {
+        font-size: 1rem;
+        padding: 10px 15px;
+        margin: 0 5px;
+    }
+    .location h3 {
+        font-size: 1.8rem;
+    }
+    #map {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .cloud {
+        display: none;
+    }
+    .kid {
+        width: 140px;
+        height: 220px;
+    }
+    .top-tabs span {
+        display: block;
+        margin: 10px auto;
+        width: 90%;
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+    .footer-heading {
+        margin-bottom: 0px;
+        margin-top: 60px;
+    }
+    .form-container {
+        padding: 15px 10px;
+    }
+    .top-tabs {
+        padding: 15px 5px;
+    }
+    #map {
+        width: 100%;
+        height: 200px;
+    }
+    .location h3 {
+        font-size: 1.5rem;
+    }
+    input,
+    textarea,
+    select {
+        font-size: 14px;
+        padding: 10px;
+    }
+    button {
+        padding: 12px;
+        font-size: 15px;
+    }
+}
+
+/* ========================================================= */
+/* Custom Message Box Styles */
+/* ========================================================= */
+.message-box {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.message-box.show {
+    display: flex;
+    opacity: 1;
+}
+
+.message-box-content {
+    background-color: #fefefe;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+    transform: translateY(-50px);
+    opacity: 0;
+    animation: slideIn 0.3s forwards;
+}
+
+@keyframes slideIn {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.close-button {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.message-box-content p {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 0;
+}

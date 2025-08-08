@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning Stars</title>
+    <link rel="stylesheet" href="home.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <img src="image/logo.png" alt="Learning Stars Logo" class="logo" />
+
+        <nav class="nav">
+            <ul id="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="program.html">PROGRAMS</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+        </nav>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Learning Stars</h1>
+            <h2>Empowering young minds</h2>
+        </div>
+        <img src="image/rocket.webp" alt="Rocket" class="rocket" />
+    </section>
+
+    <section class="about-us" id="about-us-section">
+        <img src="image/left-boy.webp" alt="Boy with balloon" class="about-boy" />
+        <img src="image/right-girl.webp" alt="Girl with balloon" class="about-girl" />
+
+        <div class="about-card">
+            <div class="about-card-header">
+                <h2>ABOUT US</h2>
+            </div>
+            <p>
+                At Learning Stars Preschool, we provide a safe, nurturing, and engaging environment where children develop a love for learning. Our dedicated educators focus on fostering creativity, social skills, and early development through interactive activities and a structured yet fun routine.
+            </p>
+            <p>
+                Our programs cater to infants, toddlers, and preschoolers, offering hands-on learning, storytelling, outdoor play, and problem-solving activities. With a balanced approach to education, we ensure every child gains confidence, essential skills, and school readiness in a caring atmosphere.
+            </p>
+            <p>
+                If you're looking for a trusted preschool, contact us today to learn more, schedule a tour, or enroll your child!
+            </p>
+        </div>
+    </section>
+
+    <section class="programs" id="programs-section">
+        <div class="programs-header">
+            <h2>OUR PROGRAMS</h2>
+        </div>
+        <div class="program-cards-container">
+            <div class="program-card playgroup">
+                <img src="image/playgroup.webp" alt="Playgroup Icon" />
+                <h3>PLAYGROUP</h3>
+                <p>A fun-filled environment for early exploration, socialization, and sensory play to spark curiosity and learning.</p>
+            </div>
+            <div class="program-card nursery">
+                <img src="image/nursery.webp" alt="Nursery Icon" />
+                <h3>NURSERY</h3>
+                <p>Our curious toddlers engage in hands-on activities, art, and music to develop motor skills and social confidence.</p>
+            </div>
+            <div class="program-card junior-kg">
+                <img src="image/jkg.webp" alt="Junior KG Icon" />
+                <h3>JUNIOR KG</h3>
+                <p>Preschoolers learn through structured play, literacy, and problem-solving, preparing them for kindergarten.</p>
+            </div>
+            <div class="program-card senior-kg">
+                <img src="image/skg.webp" alt="Senior KG Icon" />
+                <h3>SENIOR KG</h3>
+                <p>Advanced curriculum focusing on reading, writing, and early math skills to ensure a smooth transition to school.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="activities-services" id="enrichment-programs-section">
+        <div class="activities-services-header">
+            <h2>ENRICHMENT PROGRAMS</h2>
+        </div>
+        <div class="activity-item left-image">
+            <div class="activity-image">
+                <img src="image/activity.webp" alt="Special Activities" />
+            </div>
+            <div class="activity-content">
+                <h3>SPECIAL ACTIVITIES</h3>
+                <p>At Learning Stars Preschool, we believe in providing a vibrant and enriching learning experience that goes beyond traditional education. Our special activities are designed to develop essential skills, ensuring every child enjoys a holistic development journey.</p>
+                <button>Enquire to Join Now</button>
+            </div>
+        </div>
+
+        <div class="activity-item right-image">
+            <div class="activity-content">
+                <h3>DAY CARE</h3>
+                <p>At Learning Stars Preschool, our daycare program provides a warm and caring environment where children feel safe, loved, and valued. We focus on fostering creativity, confidence, and social skills through engaging activities like storytelling, music, art, and group play.</p>
+                <button>Enquire to Join Now</button>
+            </div>
+            <div class="activity-image">
+                <img src="image/daycare.webp" alt="Day Care" />
+            </div>
+        </div>
+
+        <div class="activity-item left-image">
+            <div class="activity-image">
+                <img src="image/afterSchool.webp" alt="After School Enrichment Program" />
+            </div>
+            <div class="activity-content">
+                <h3>AFTER SCHOOL ENRICHMENT PROGRAM</h3>
+                <p>At Learning Stars PlaySchool, our after school enrichment activities provide a fun and engaging space for children to explore new interests. Through music, art, storytelling, creativity, and continued learning beyond the classroom.</p>
+                <button>Enquire to Join Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials-section">
+        <div class="testimonials-container">
+            <h2>TESTIMONIALS</h2>
+            <div class="testimonial-card active">
+                <p>"Students have a bright future at Learning Star."</p>
+                <div class="rating">★★★★★</div>
+                <p class="author">- Prakriti, Parent</p>
+            </div>
+            <div class="testimonial-card">
+                <p>"The teachers are so caring and the learning environment is fantastic!"</p>
+                <div class="rating">★★★★★</div>
+                <p class="author">- Rohan, Parent</p>
+            </div>
+            <div class="testimonial-card">
+                <p>"My child has developed so much confidence since joining Learning Stars."</p>
+                <div class="rating">★★★★★</div>
+                <p class="author">- Ananya, Parent</p>
+            </div>
+        </div>
+    </section>
+    
+    <div id="footer-placeholder"></div>
+
+    <script src="home.js"></script>
+    <script src="loadFooter.js"></script>
+</body>
+</html>

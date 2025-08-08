@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .footer {
+    background-color: #f7e07a; 
+    background-image: url('image/footer-bg.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    color: #1d3557;
+    padding: 60px 20px 30px;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    overflow: hidden;
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.5);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 280px;
+    margin-bottom: 20px;
+}
+
+.footer-section h3 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #e63946;
+    font-weight: 700;
+}
+
+.contact-info p,
+.operating-hours p,
+.quick-links ul li {
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-info .icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.quick-links { /* Added this rule */
+    text-align: left; /* Align the content of the quick-links section to the left */
+}
+
+.quick-links ul {
+    list-style: none;
+    padding: 0; /* Ensures no default left padding */
+    margin: 0; /* Ensures no default left margin */
+    /* text-align: left; - Removed this, as it's now on the parent .quick-links */
+}
+
+.quick-links ul li a {
+    text-decoration: none;
+    color: #1d3557;
+    transition: color 0.3s ease;
+}
+
+.quick-links ul li a:hover {
+    color: #e63946;
+}
+
+.footer-image-rainbow {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    max-height: 100%;
+    width: auto;
+    z-index: 1;
+}
+
+.copyright-bar-white {
+    background-color: #ffffff;
+    color: #1d3557;
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 0.9rem;
+    border-top: 1px solid #e1eaf1;
+    z-index: 2;
+    position: relative;
+}
+
+.copyright-bar-white p {
+    margin: 0;
+    padding: 5px 0;
+}
+
+/* Responsive styles for mobile */
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 15px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .footer-section {
+        min-width: unset;
+        width: 100%;
+        max-width: 400px;
+        background-color: transparent;
+        padding: 0;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .footer-section h3 {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+    
+    .contact-info p,
+    .operating-hours p,
+    .quick-links ul li {
+        font-size: 0.9rem;
+        justify-content: center;
+        margin-bottom: 5px;
+    }
+
+    .contact-info .icon {
+        display: none;
+    }
+    
+    .footer-image-rainbow {
+        display: block;
+        width: 150px;
+        height: auto;
+        bottom: 0;
+        right: -20px;
+    }
+
+    .copyright-bar-white {
+        padding: 15px 10px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section contact-info">
+                <h3>FIND US HERE</h3>
+                <p>
+                    <img src="image/placeholder.png" alt="Location Icon" class="icon">
+                    Learning Stars Preschool and Day Care,<br>
+                    No: 97 Shree Lakshmi Nilaya,<br>
+                    1st main road Havanoor extention,<br>
+                    Hesaraghatta main road, Nagasandra post,<br>
+                    Bangalore North - 560073
+                </p>
+                <p>
+                    <img src="image/email.png" alt="Email Icon" class="icon">
+                    Email: info@learningstarspreschool.com
+                </p>
+                <p>
+                    <img src="image/phone-call.png" alt="Phone Icon" class="icon">
+                    Phone: +91 78928-70422
+                </p>
+            </div>
+
+            <div class="footer-section operating-hours">
+                <h3>Operating Hours</h3>
+                <p>School: 9 AM - 1:30 PM</p>
+                <p>Daycare: 7:30 AM - 7:30 PM</p>
+                <p>Extra Curricular Activities: 4:30 PM - 7:30 PM</p>
+            </div>
+
+            <div class="footer-section quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="program.html">Programs</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <img src="image/rainbow.webp" alt="Rainbow and kids" class="footer-image-rainbow" />
+    </footer>
+
+    <div class="copyright-bar-white">
+        <p>Copyright &copy; 2023 Learningstarspreschool. All rights reserved.</p>
+        <p>Designed & Developed by XL Management Services</p>
+    </div>
+</body>
+</html>

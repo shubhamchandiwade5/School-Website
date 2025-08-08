@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Programs - Learning Stars</title>
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="programs.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <img src="image/logo.png" alt="Learning Stars Logo" class="logo" />
+
+        <nav class="nav">
+            <ul id="nav-links">
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="programs.html" class="active">PROGRAMS</a></li>
+                <li><a href="index.html#gallery-section">GALLERY</a></li>
+                <li><a href="index.html#contact-us-section">CONTACT US</a></li>
+            </ul>
+        </nav>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </header>
+
+    <section class="programs-page-content">
+        <div class="programs-header-main">
+            <h2>OUR PROGRAM</h2>
+        </div>
+
+        <div class="program-cards-grid">
+            <div class="program-card program-playgroup" data-program-id="playgroup">
+                <img src="image/playgroup.webp" alt="Playgroup" />
+                <h3>Playgroup</h3>
+                <p class="age-text">Above 2 years</p>
+                <!-- This description is for mobile/tablet click expansion -->
+                <div class="program-description-mobile">
+                    <p>Our Play Group program focuses on building a strong foundation for early childhood development. Through engaging activities, we enhance motor skills, sensory exploration, and cognitive abilities. Interactive storytelling introduces new words and phrases, aiding language development, while fun-filled playtime fosters social skills and emotional intelligence. Our child-friendly environment encourages curiosity, creativity, and confidence, setting the stage for a lifelong love of learning.</p>
+                </div>
+            </div>
+            <div class="program-card program-nursery" data-program-id="nursery">
+                <img src="image/nursery.webp" alt="Nursery" />
+                <h3>Nursery</h3>
+                <p class="age-text">Above 3 years</p>
+                <!-- This description is for mobile/tablet click expansion -->
+                <div class="program-description-mobile">
+                    <p>Our Nursery program nurtures curious toddlers through hands-on activities, art, and music. We focus on developing fine and gross motor skills, fostering social confidence through group play, and introducing early literacy and numeracy concepts in a playful manner. Children engage in imaginative play, creative expression, and discovery-based learning, building a strong foundation for their academic journey.</p>
+                </div>
+            </div>
+            <div class="program-card program-junior-kg" data-program-id="junior-kg">
+                <img src="image/jkg.webp" alt="Junior KG" />
+                <h3>Junior KG</h3>
+                <p class="age-text">Above 4 years</p>
+                <!-- This description is for mobile/tablet click expansion -->
+                <div class="program-description-mobile">
+                    <p>Our Junior KG program builds on early learning by introducing structured play, literacy, and problem-solving. Children engage in activities that enhance pre-reading, pre-writing, and basic math skills. We encourage critical thinking, independent exploration, and collaborative projects, preparing them for kindergarten with a strong sense of curiosity and a love for learning.</p>
+                </div>
+            </div>
+            <div class="program-card program-senior-kg" data-program-id="senior-kg">
+                <img src="image/skg.webp" alt="Senior KG" />
+                <h3>Senior KG</h3>
+                <p class="age-text">Above 5 years</p>
+                <!-- This description is for mobile/tablet click expansion -->
+                <div class="program-description-mobile">
+                    <p>The Senior KG program offers an advanced curriculum focused on preparing children for elementary school. We emphasize reading, writing, and early math skills through interactive lessons and engaging projects, ensuring a smooth and confident transition to their next educational stage.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- This is the shared container for desktop hover description -->
+        <div id="program-description-display-desktop" class="program-description-display-desktop">
+            <p id="program-description-text-desktop"></p>
+        </div>
+
+    </section>
+
+    <!-- NEW PROGRAM GALLERY SECTION -->
+    <section class="program-gallery">
+        <div class="program-gallery-grid">
+            <div class="gallery-item border-red">
+                <img src="image/program-gallery-1.jpg" alt="Program Gallery Image 1">
+            </div>
+            <div class="gallery-item border-blue">
+                <img src="image/program-gallery-2.jpg" alt="Program Gallery Image 2">
+            </div>
+            <div class="gallery-item border-yellow">
+                <img src="image/program-gallery-3.jpg" alt="Program Gallery Image 3">
+            </div>
+            <div class="gallery-item border-green">
+                <img src="image/program-gallery-4.jpg" alt="Program Gallery Image 4">
+            </div>
+            <div class="gallery-item border-red">
+                <img src="image/program-gallery-5.jpg" alt="Program Gallery Image 5">
+            </div>
+            <div class="gallery-item border-blue">
+                <img src="image/program-gallery-6.jpg" alt="Program Gallery Image 6">
+            </div>
+            <div class="gallery-item border-yellow">
+                <img src="image/program-gallery-7.jpg" alt="Program Gallery Image 7">
+            </div>
+            <div class="gallery-item border-green">
+                <img src="image/program-gallery-8.jpg" alt="Program Gallery Image 8">
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER WILL BE LOADED HERE BY JS -->
+    <div id="footer-placeholder"></div>
+
+    <script src="home.js"></script>
+    <script src="loadFooter.js"></script>
+    <script src="programs.js"></script> <!-- Link to the new programs.js -->
+</body>
+</html>

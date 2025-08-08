@@ -1,0 +1,297 @@
+/* ========================================================= */
+/* PROGRAMS PAGE STYLES */
+/* ========================================================= */
+.programs-page-content {
+    min-height: 100vh;
+    width: 100%;
+    background: url('image/cloud-bg.webp') no-repeat center center; /* Reusing cloud background */
+    background-size: cover;
+    text-align: center;
+    padding: 120px 20px 80px; /* Adjust padding to account for fixed header */
+}
+
+.programs-header-main {
+    background-color: #457b9d; /* Blue background for the heading */
+    color: white;
+    padding: 15px 50px;
+    border-radius: 50px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 60px; /* Space below the main heading */
+}
+
+.programs-header-main h2 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.program-cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Space between cards */
+    max-width: 1200px; /* Adjusted max-width to fit 4 cards + gaps */
+    margin: 0 auto;
+}
+
+.program-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Ensures image corners are rounded with card */
+    width: 100%;
+    max-width: 280px; /* Max width for each card */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease; /* Added background-color transition */
+    cursor: pointer; /* Indicate it's clickable/hoverable */
+}
+
+.program-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Style for the active/hovered card on desktop */
+.program-card:hover h3,
+.program-card:hover p.age-text {
+    color: white; /* White text on hover/active */
+}
+
+/* Specific colors for card backgrounds (as seen in reference) - These will be overridden by active/hover */
+.program-playgroup { background-color: #a8dadc; } /* Light blue */
+.program-nursery { background-color: #457b9d; } /* Medium blue */
+.program-junior-kg { background-color: #fca311; } /* Orange/Yellow */
+.program-senior-kg { background-color: #52a654; } /* Green */
+
+.program-card img {
+    width: 100%;
+    height: 180px; /* Fixed height for images */
+    object-fit: cover; /* Ensures images cover the area without distortion */
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.program-card h3 {
+    font-size: 1.6rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #1d3557; /* Dark blue for program titles */
+    font-weight: 600;
+    transition: color 0.3s ease; /* Smooth text color change */
+}
+
+.program-card p.age-text { /* Specific class for age text */
+    font-size: 1.1rem;
+    color: #e63946; /* Red for age description */
+    margin-bottom: 20px;
+    font-weight: 500;
+    transition: color 0.3s ease; /* Smooth text color change */
+}
+
+
+/* ========================================================= */
+/* PROGRAM DESCRIPTION FOR DESKTOP (Shared area below grid) */
+/* ========================================================= */
+.program-description-display-desktop {
+    background-color: #e63946; /* Red background as per screenshot */
+    color: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin: 40px auto; /* Centered below cards */
+    max-width: 900px; /* Adjust width as needed */
+    opacity: 0;
+    height: 0; /* Initially hidden */
+    overflow: hidden;
+    transform: translateY(20px); /* Start slightly below its final position */
+    transition: opacity 0.5s ease-in-out, height 0.5s ease-in-out, transform 0.5s ease-in-out;
+    text-align: left; /* Align text within the description box */
+}
+
+.program-description-display-desktop.show {
+    opacity: 1;
+    height: auto; /* Allow height to expand to content */
+    transform: translateY(0); /* Move to its final position */
+}
+
+.program-description-display-desktop p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ========================================================= */
+/* PROGRAM DESCRIPTION FOR MOBILE (Inside each card) */
+/* ========================================================= */
+.program-description-mobile {
+    background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white background */
+    color: #1d3557; /* Dark text */
+    padding: 0 20px; /* Initial padding */
+    height: 0; /* Initially hidden */
+    overflow: hidden;
+    transform: scaleY(0); /* Start hidden and scaled down */
+    transform-origin: top; /* Scale from the top */
+    transition: height 0.5s ease-in-out, padding 0.5s ease-in-out, transform 0.5s ease-in-out;
+    text-align: left;
+    width: 100%; /* Ensure it takes full width of the card */
+}
+
+.program-description-mobile p {
+    font-size: 0.95rem; /* Smaller font for description */
+    line-height: 1.5;
+    margin: 0;
+    padding-bottom: 20px; /* Padding for the text itself */
+}
+
+/* When a card is active (clicked on mobile) */
+.program-card.active {
+    background-color: #e63946; /* Red background when active */
+}
+
+.program-card.active h3,
+.program-card.active p.age-text {
+    color: white; /* White text when active */
+}
+
+.program-card.active .program-description-mobile {
+    height: auto; /* Allow height to expand to content */
+    padding-top: 20px; /* Add top padding when shown */
+    padding-bottom: 0; /* Reset bottom padding from initial state */
+    transform: scaleY(1); /* Scale up to show */
+}
+
+/* ========================================================= */
+/* PROGRAM GALLERY SECTION (New) */
+/* ========================================================= */
+.program-gallery {
+    padding: 80px 20px;
+    background-color: #f1faee; /* Light background for this section */
+    text-align: center;
+}
+
+.program-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive grid */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 5px solid transparent; /* Default transparent border */
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px; /* Fixed height for consistency */
+    object-fit: cover;
+    display: block;
+}
+
+/* Border colors for gallery items */
+.border-red { border-color: #e63946; }
+.border-blue { border-color: #457b9d; }
+.border-yellow { border-color: #fca311; }
+.border-green { border-color: #52a654; }
+
+
+/* Responsive styles for Programs page */
+@media (max-width: 992px) {
+    .programs-header-main h2 {
+        font-size: 2rem;
+    }
+    .program-cards-grid {
+        gap: 20px;
+        flex-wrap: wrap; /* Allow wrapping on smaller screens if needed, but try to keep 2 per row */
+        max-width: 500px; /* Adjust max-width to encourage 2 cards per row on tablets */
+    }
+    .program-card {
+        max-width: 220px; /* Adjust card width for tablets */
+    }
+    .program-card img {
+        height: 150px;
+    }
+    .program-card h3 {
+        font-size: 1.4rem;
+    }
+    .program-card p.age-text {
+        font-size: 1rem;
+    }
+    /* Hide desktop description on tablets/mobile */
+    .program-description-display-desktop {
+        display: none;
+    }
+    /* Adjust mobile description for tablets */
+    .program-description-mobile p {
+        font-size: 0.9rem;
+    }
+
+    .program-gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Adjust grid for tablets */
+        gap: 20px;
+    }
+    .gallery-item img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 768px) {
+    .programs-page-content {
+        padding-top: 100px; /* Adjust padding for smaller header on mobile */
+    }
+    .programs-header-main h2 {
+        font-size: 1.8rem;
+    }
+    .program-cards-grid {
+        flex-direction: column; /* Stack cards vertically on mobile */
+        align-items: center;
+        gap: 25px;
+        max-width: 100%; /* Allow cards to take full width when stacked */
+    }
+    .program-card {
+        max-width: 300px; /* Wider cards when stacked */
+        width: 90%; /* Take up most of the width */
+    }
+    .program-card img {
+        height: 160px;
+    }
+    .program-card h3 {
+        font-size: 1.5rem;
+    }
+    .program-card p.age-text {
+        font-size: 1.05rem;
+    }
+    /* Hide desktop description on mobile */
+    .program-description-display-desktop {
+        display: none;
+    }
+    /* Adjust mobile description for mobile */
+    .program-description-mobile p {
+        font-size: 0.95rem;
+    }
+
+    .program-gallery {
+        padding: 50px 15px; /* Adjust padding for mobile */
+    }
+    .program-gallery-grid {
+        grid-template-columns: 1fr; /* Stack images vertically on mobile */
+        gap: 20px;
+    }
+    .gallery-item img {
+        height: 220px; /* Adjust height for mobile if needed */
+    }
+}

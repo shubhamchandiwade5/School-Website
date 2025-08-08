@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Learning Stars</title>
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="contact.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Baloo+2&family=Pacifico&display=swap" rel="stylesheet">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+    <header class="header">
+        <img src="image/logo.png" alt="Learning Stars Logo" class="logo" />
+
+        <nav class="nav">
+            <ul id="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="programs.html">PROGRAMS</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="contact.html" class="active">CONTACT US</a></li>
+            </ul>
+        </nav>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </header>
+
+    <main class="contact-page-content">
+        <!-- Top Tabs -->
+        <div class="top-tabs">
+            <span class="active" id="contact-tab">Contact Us</span>
+            <span id="admission-tab">Admission</span>
+            <span id="daycare-tab">Daycare</span>
+        </div>
+
+        <!-- Form and Location Section - Now with a single background image and changing background color -->
+        <div class="form-location-section"> <!-- No initial background class here -->
+            <!-- img src="images/star.png" class="star center-star" alt="star"<> -->
+
+            <div class="form-container">
+                <div id="contact-form" class="form-section active">
+                    <form action="contact.php" method="post">
+                        <input type="hidden" name="form_type" value="contact">
+                        <input type="text" name="name" placeholder="Your Name" required />
+                        <input type="email" name="email" placeholder="Your Email" required />
+                        <input type="number" name="contact" placeholder="Your Contact Number" required pattern="[0-9]{10}" title="Please enter a valid 10-digit contact number" />
+                        <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+                        <div class="g-recaptcha" data-sitekey="6LfqPZsrAAAAAHeGqXuvJ-EifxBhRdezBX9kO3cN"></div>
+                        <button type="submit">SEND A MESSAGE</button>
+                    </form>
+                </div>
+
+                <div id="admission-form" class="form-section">
+                    <form action="contact.php" method="post">
+                        <input type="hidden" name="form_type" value="admission">
+                        <input type="text" name="name" placeholder="Parent's Name" required />
+                        <input type="tel" name="contact" placeholder="Your Contact Number" required pattern="[0-9]{10}" title="Please enter a valid 10-digit contact number" autocomplete="tel" />
+                        <input type="email" name="email" placeholder="E-Mail" required />
+                        <input type="text" name="child_name" placeholder="Child's Name" required />
+                        <input type="date" name="dob" required />
+                        <select name="program" required>
+                            <option value="" disabled selected>Program</option>
+                            <option value="Playgroup">Playgroup</option>
+                            <option value="Nursery">Nursery</option>
+                            <option value="Junior KG">Junior KG</option>
+                            <option value="Senior KG">Senior KG</option>
+                        </select>
+                        <div class="g-recaptcha" data-sitekey="6LfqPZsrAAAAAHeGqXuvJ-EifxBhRdezBX9kO3cN"></div>
+                        <button type="submit">SUBMIT</button>
+                    </form>
+                </div>
+
+                <div id="daycare-form" class="form-section">
+                    <form action="contact.php" method="post">
+                        <input type="hidden" name="form_type" value="daycare">
+                        <input type="text" name="name" placeholder="Parent's Name" required />
+                        <input type="tel" name="contact" placeholder="Your Contact Number" required pattern="[0-9]{10}" title="Please enter a valid 10-digit contact number" autocomplete="tel" />
+                        <input type="email" name="email" placeholder="E-Mail" required />
+                        <input type="text" name="child_name" placeholder="Child's Name" required />
+                        <textarea name="requirements" placeholder="Any specific requirements?" required></textarea>
+                        <button type="submit">SEND REQUEST</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Location Section with Kids -->
+            <div class="location">
+                <h3>LOCATION</h3>
+                <div id="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.7796237921443!2d77.5064931!3d13.049694899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3cd217e37a6f%3A0xff252e67f9b4c37b!2sLEARNING%20STARS%20PRESCHOOL!5e0!3m2!1sen!2sin!4v1744889736420!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <img src="image/left-boy.webp" alt="Kid Left" class="kid kid-left">
+                <img src="image/right-girl.webp" alt="Kid Right" class="kid kid-right">
+            </div>
+        </div>
+    </main>
+
+    <!-- Custom Message Box -->
+    <div id="customMessageBox" class="message-box">
+        <div class="message-box-content">
+            <span class="close-button">&times;</span>
+            <p id="messageBoxText"></p>
+        </div>
+    </div>
+
+    <!-- FOOTER WILL BE LOADED HERE BY JS -->
+    <div id="footer-placeholder"></div>
+
+    <script src="home.js"></script>
+    <script src="loadFooter.js"></script> <!-- Ensure this is linked -->
+    <script src="contact.js"></script>
+</body>
+</html>

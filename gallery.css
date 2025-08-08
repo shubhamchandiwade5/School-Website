@@ -1,0 +1,173 @@
+/* ========================================================= */
+/* GALLERY PAGE STYLES */
+/* ========================================================= */
+/* Removed background from .gallery-page-content as sections will have their own */
+.gallery-page-content {
+    /* This section is now just a container for the wrappers, no direct background */
+    min-height: 100vh;
+    width: 100%;
+    background-color: #f8fcfd; /* A neutral background for the main page content */
+    text-align: center;
+    /* Removed padding-top here as the first wrapper will handle it */
+    padding-bottom: 80px;
+}
+
+.gallery-header-main {
+    background-color: #457b9d; /* Blue background for the main heading */
+    color: white;
+    padding: 15px 50px;
+    border-radius: 50px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    /* Key change: Use display: block; and margin: 60px auto; for centering */
+    display: block; /* Change to block so margin auto works reliably */
+    width: fit-content; /* Ensure it only takes up as much width as its content */
+    margin: 60px auto; /* Vertically space it and horizontally center */
+}
+
+.gallery-header-main h2 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+/* New wrapper for each gallery section */
+.gallery-section-wrapper {
+    padding: 60px 20px; /* Padding for the entire section wrapper */
+    margin-bottom: 0; /* No margin between wrappers, padding handles spacing */
+    background-size: cover;
+    background-repeat: no-repeat; /* Ensure no repeat */
+    background-position: center center;
+    overflow: hidden; /* Important for background to cover properly */
+}
+
+/* Specific background for the first section (Students in Action) */
+.gallery-section-wrapper.cloud-bg-section {
+    background-image: url('image/cloud-bg.webp');
+    padding-top: 120px; /* Add padding at the top to account for header height */
+}
+
+/* Specific background for the rest of the sections */
+.gallery-section-wrapper.about-bg-section {
+    background-image: url('image/about-bg.webp'); /* Assuming you have this image */
+}
+
+
+.gallery-section-description {
+    color: #1d3557; /* Dark blue text */
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 900px;
+    margin: 0 auto 60px auto; /* Centered with space below */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.gallery-section-description.blue-bg {
+    background-color: #a8dadc; /* Light blue background for description box */
+}
+
+.gallery-section-description.red-bg {
+    background-color: #e63946; /* Red background for description box */
+    color: white; /* White text for red background */
+}
+
+.gallery-section-description h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.gallery-section-description p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive grid for images */
+    gap: 25px; /* Space between images */
+    max-width: 1200px;
+    margin: 0 auto 60px auto; /* Centered with space below */
+}
+
+.gallery-item {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 220px; /* Fixed height for consistency */
+    object-fit: cover;
+    display: block;
+}
+
+/* Responsive styles for Gallery page */
+@media (max-width: 992px) {
+    .gallery-header-main h2 {
+        font-size: 2rem;
+    }
+    .gallery-section-description {
+        padding: 25px;
+        margin-bottom: 40px;
+    }
+    .gallery-section-description h3 {
+        font-size: 1.8rem;
+    }
+    .gallery-section-description p {
+        font-size: 1rem;
+    }
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Adjust grid for tablets */
+        gap: 20px;
+    }
+    .gallery-item img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-page-content {
+        /* No direct background or padding-top here */
+        padding-top: 0; /* Reset padding-top */
+    }
+    .gallery-section-wrapper {
+        padding: 40px 15px; /* Adjust padding for mobile */
+        padding-top: 100px; /* Adjust padding-top for header on mobile */
+    }
+    .gallery-header-main {
+        margin-top: 30px; /* Adjust margin for mobile heading */
+    }
+    .gallery-header-main h2 {
+        font-size: 1.8rem;
+    }
+    .gallery-section-description {
+        padding: 20px;
+        margin-bottom: 30px;
+    }
+    .gallery-section-description h3 {
+        font-size: 1.5rem;
+    }
+    .gallery-section-description p {
+        font-size: 0.95rem;
+    }
+    .gallery-grid {
+        grid-template-columns: 1fr; /* Stack images vertically on mobile */
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+    .gallery-item img {
+        height: 200px; /* Adjust height for mobile if needed */
+    }
+}

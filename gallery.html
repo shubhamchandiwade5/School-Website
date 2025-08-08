@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery - Learning Stars</title>
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="gallery.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- The header is now part of the first background section -->
+    <header class="header">
+        <img src="image/logo.png" alt="Learning Stars Logo" class="logo" />
+
+        <nav class="nav">
+            <ul id="nav-links">
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="programs.html">PROGRAMS</a></li>
+                <li><a href="gallery.html" class="active">GALLERY</a></li>
+                <li><a href="index.html#contact-us-section">CONTACT US</a></li>
+            </ul>
+        </nav>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </header>
+
+    <!-- Main content area, starts with the first background section -->
+    <main class="main-content">
+        <!-- 1st Section: Students in Action - Cloud Background -->
+        <div class="gallery-section-wrapper cloud-bg-section">
+            <div class="gallery-header-main">
+                <h2>GALLERY</h2>
+            </div>
+            <div class="gallery-section-description gallery-category-header blue-bg">
+                <h3>Students in Action</h3>
+                <p>Our gallery captures these magical moments—bright smiles, curious minds, and tiny hands creating big dreams. Take a glimpse into their world, where learning feels like play, friendships blossom, and every day is an adventure!</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="image/gallery1.webp" 
+                         alt="Students in Action 1" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery1.webp 300w,
+                                 image/gallery1.webp 600w,
+                                 image/gallery1.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery2.webp" 
+                         alt="Students in Action 2" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery2.webp 300w,
+                                 image/gallery2.webp 600w,
+                                 image/gallery2.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery3.webp" 
+                         alt="Students in Action 3" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery3.webp 300w,
+                                 image/gallery3.webp 600w,
+                                 image/gallery3.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery4.webp" 
+                         alt="Students in Action 4" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery4.webp 300w,
+                                 image/gallery4.webp 600w,
+                                 image/gallery4.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+            </div>
+        </div>
+
+        <!-- 2nd Section: Spacious Classrooms - About Background -->
+        <div class="gallery-section-wrapper about-bg-section">
+            <div class="gallery-section-description gallery-category-header red-bg">
+                <h3>Spacious Classrooms</h3>
+                <p>Each classroom is thoughtfully arranged to encourage independent learning, group activities, and hands-on experiences, ensuring that every child feels happy, focused, and inspired. A well-organized space fosters curiosity, creativity, and confidence, making learning both fun and effective!</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="image/gallery5.webp" 
+                         alt="Classroom 1" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery5.webp 300w,
+                                 image/gallery5.webp 600w,
+                                 image/gallery5.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery6.webp" 
+                         alt="Classroom 2" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery6.webp 300w,
+                                 image/gallery6.webp 600w,
+                                 image/gallery6.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery7.webp" 
+                         alt="Classroom 3" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery7.webp 300w,
+                                 image/gallery7.webp 600w,
+                                 image/gallery7.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery8.webp" 
+                         alt="Classroom 4" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery8.webp 300w,
+                                 image/gallery8.webp 600w,
+                                 image/gallery8.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+            </div>
+        </div>
+
+        <!-- 3rd Section: Beyond the Classrooms - About Background -->
+        <div class="gallery-section-wrapper about-bg-section">
+            <div class="gallery-section-description gallery-category-header blue-bg">
+                <h3>Beyond the Classrooms</h3>
+                <p>We believe in hands-on experiences that help children discover, explore, and grow in real-world settings. From outdoor play and nature walks to field trips, storytelling sessions, and creative workshops, our little learners engage in activities that spark curiosity and build life skills.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="image/gallery9.webp" 
+                         alt="Beyond Classroom 1" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery9.webp 300w,
+                                 image/gallery9.webp 600w,
+                                 image/gallery9.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery10.webp" 
+                         alt="Beyond Classroom 2" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery10.webp 300w,
+                                 image/gallery10.webp 600w,
+                                 image/gallery10.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery11.webp" 
+                         alt="Beyond Classroom 3" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery11.webp 300w,
+                                 image/gallery11.webp 600w,
+                                 image/gallery11.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery12.webp" 
+                         alt="Beyond Classroom 4" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery12.webp 300w,
+                                 image/gallery12.webp 600w,
+                                 image/gallery12.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+            </div>
+        </div>
+
+        <!-- 4th Section: School Milestones - About Background -->
+        <div class="gallery-section-wrapper about-bg-section">
+            <div class="gallery-section-description gallery-category-header red-bg">
+                <h3>School Milestones</h3>
+                <p>At Learning Stars Preschool, every milestone reflects our commitment to creating a nurturing and inspiring learning environment. From our founding, we have grown into a trusted preschool with a thriving community of happy learners. Over the years, we have expanded our programs to include Abacus, dance, art, and communication classes, introduced spacious classrooms and interactive play areas, and organized exciting field trips, workshops, and events beyond the classroom.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="image/gallery13.webp" 
+                         alt="Milestone 1" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery13.webp 300w,
+                                 image/gallery13.webp 600w,
+                                 image/gallery13.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery14.webp" 
+                         alt="Milestone 2" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery14.webp 300w,
+                                 image/gallery14.webp 600w,
+                                 image/gallery14.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery15.webp" 
+                         alt="Milestone 3" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery15.webp 300w,
+                                 image/gallery15.webp 600w,
+                                 image/gallery15.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery16.webp" 
+                         alt="Milestone 4" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery16.webp 300w,
+                                 image/gallery16.webp 600w,
+                                 image/gallery16.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+            </div>
+        </div>
+
+        <!-- 5th Section: Facilities - About Background -->
+        <div class="gallery-section-wrapper about-bg-section">
+            <div class="gallery-section-description gallery-category-header blue-bg">
+                <h3>Facilities</h3>
+                <p>At Learning Stars Preschool, we’ve created a warm and welcoming space where children feel safe, happy, and excited to learn. Our bright and spacious classrooms make learning fun, while our indoor and outdoor play areas let kids explore, run, and grow. From a cozy reading corner to hands-on activity zones, every space is designed to spark curiosity and creativity. With a focus on safety, hygiene, and comfort, we ensure that every child feels at home while discovering new things every day!</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="image/gallery17.webp" 
+                         alt="Facility 1" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery17.webp 300w,
+                                 image/gallery17.webp 600w,
+                                 image/gallery17.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery18.webp" 
+                         alt="Facility 2" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery18.webp 300w,
+                                 image/gallery18.webp 600w,
+                                 image/gallery18.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery19.webp" 
+                         alt="Facility 3" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery19.webp 300w,
+                                 image/gallery19.webp 600w,
+                                 image/gallery19.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+                <div class="gallery-item">
+                    <img src="image/gallery20.webp" 
+                         alt="Facility 4" 
+                         decoding="async" 
+                         width="280" 
+                         height="220"
+                         srcset="image/gallery20.webp 300w,
+                                 image/gallery20.webp 600w,
+                                 image/gallery20.webp 1200w"
+                         sizes="(max-width: 768px) 90vw, (max-width: 992px) 45vw, 280px">
+                </div>
+            </div>
+        </div>
+
+    </main> <!-- End of main content area -->
+
+    <!-- FOOTER WILL BE LOADED HERE BY JS -->
+    <div id="footer-placeholder"></div>
+
+    <script src="home.js"></script>
+    <script src="loadFooter.js"></script>
+</body>
+</html>
